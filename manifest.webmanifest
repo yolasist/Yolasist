@@ -1,0 +1,10 @@
+{
+  "name": "YOLASİST – Türkiye'nin Akıllı Yol Asistanı",
+  "short_name": "YOLASİST",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#06121d",
+  "theme_color": "#081a2a",
+  "lang": "tr",
+  "icons": []
+}
